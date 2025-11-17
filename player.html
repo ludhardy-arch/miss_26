@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Joueur - Miss France</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🎀 Bienvenue joueur ! 🎀</h1>
+
+  <h2>📜 Règles du jeu :</h2>
+  <ul>
+    <li>📌 Le jeu commencera quand l’admin lancera le vote.</li>
+    <li>💖 Vous pourrez sélectionner vos <strong>15 miss</strong>.</li>
+    <li>⏰ Les votes continuent jusqu’à ce que l’admin arrête le vote.</li>
+  </ul>
+
+  <label>
+    <input type="checkbox" id="confirm-rules">
+    J’ai lu et compris les règles ✅
+  </label><br><br>
+
+  <button id="start-game" disabled>Commencer le jeu</button>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
